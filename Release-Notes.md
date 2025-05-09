@@ -1,5 +1,3 @@
-# Release Notes
-
 ## Version 1.1.0
 
 Released: May 2025
