@@ -1,8 +1,8 @@
-# MathStuff Library
+# mathstuff Library
 
 [![](https://jitpack.io/v/zahid4kh/mathstuff.svg)](https://jitpack.io/#zahid4kh/mathstuff) [![Kotlin](https://img.shields.io/badge/Kotlin-2.1.0-blue.svg?logo=kotlin)](https://kotlinlang.org/docs/releases.html#release-details)
 
-**MathStuff** is a lightweight Kotlin library that provides a comprehensive set of mathematical functions for various domains including:
+**mathstuff** is a lightweight Kotlin library that provides a comprehensive set of mathematical functions for various domains including:
 
 - Basic arithmetic
 - 2D and 3D geometry
