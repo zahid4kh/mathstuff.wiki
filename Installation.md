@@ -1,5 +1,3 @@
-# Installation
-
 MathStuff is distributed through JitPack. Follow these instructions to add it to your project.
 
 ## Option 1: If you manage repositories in `build.gradle.kts`
