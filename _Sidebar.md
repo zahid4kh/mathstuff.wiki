@@ -3,5 +3,5 @@
 * [Home](Home)
 * [Installation](Installation)
 * [Release Notes](Release-Notes)
-* [Package Reference](Package-Reference)
-* [Usage Examples](Usage-Examples)
+* [Package Reference](Package-Reference) (will add soon)
+* [Usage Examples](Usage-Examples) (will add soon)
